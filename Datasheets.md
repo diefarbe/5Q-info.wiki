@@ -1,0 +1,1 @@
+[CPU](https://www.st.com/en/microcontrollers/stm32f401vb.html#design-scroll)
