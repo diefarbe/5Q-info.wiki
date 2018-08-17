@@ -1,7 +1,9 @@
-```#0 : stm32f2x at 0x08000000, size 0x00020000, buswidth 0, chipwidth 0
+```
+#0 : stm32f2x at 0x08000000, size 0x00020000, buswidth 0, chipwidth 0
     #  0: 0x00000000 (0x4000 16kB) not protected
     #  1: 0x00004000 (0x4000 16kB) not protected
     #  2: 0x00008000 (0x4000 16kB) not protected
     #  3: 0x0000c000 (0x4000 16kB) not protected
     #  4: 0x00010000 (0x10000 64kB) not protected
-STM32F4xx (Low Power) - Rev: unknown (0x0001)```
+STM32F4xx (Low Power) - Rev: unknown (0x0001)
+```
