@@ -1,4 +1,5 @@
-```===== arm v7m registers
+```
+===== arm v7m registers
 (0) r0 (/32): 0x40012000
 (1) r1 (/32): 0x00000301
 (2) r2 (/32): 0x0000000C
@@ -53,4 +54,5 @@
 (50) dwt_2_function (/32)
 (51) dwt_3_comp (/32)
 (52) dwt_3_mask (/4)
-(53) dwt_3_function (/32)```
+(53) dwt_3_function (/32)
+```
