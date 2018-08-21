@@ -51,7 +51,7 @@ The following address information relates to version 7.3.253 of the original fir
 |-
 |200076f0
 |Unused?  Heap?
-|35087 bytes
+|35088 bytes
 |}
 
 == Specific code and data addresses ==
