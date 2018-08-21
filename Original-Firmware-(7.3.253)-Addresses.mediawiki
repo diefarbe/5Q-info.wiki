@@ -1,0 +1,100 @@
+The following address information relates to version 7.3.253 of the original firmware for the STM32F401.
+
+== Flash layout ==
+{|
+|Start address
+|Contents
+|Size
+|-
+|08000000
+|Interrupt vectors
+|404 bytes
+|-
+|08000194
+|Program code
+|47992 bytes
+|-
+|0800bd0c
+|Read-only data
+|3060 bytes
+|-
+|0800c900
+|Compressed initial values for initialized data (unpacked to 20000000 at reset)
+|148 bytes
+|-
+|0800c994
+|Unused (all FF)
+|13916 bytes
+|-
+|0800fff0
+|Unknown (magic pattern?)
+|16 bytes
+|-
+|08010000
+|Unused (all FF)
+|64K
+|}
+
+== SRAM layout ==
+{|
+|Start address
+|Contents
+|Size
+|-
+|20000000
+|Initialized data (unpacked from 0800c900 at reset)
+|504 bytes
+|-
+|200001f8
+|Uninitialized data, including stack (cleared at reset)
+|29944 bytes
+|-
+|200076f0
+|Unused?  Heap?
+|35087 bytes
+|}
+
+== Specific code and data addresses ==
+
+=== Interrupt handlers ===
+
+;0800102c
+: IRQ14 (DMA1_Stream3)
+;08001038
+: IRQ15 (DMA1_Stream4)
+;08001044
+: IRQ56 (DMA2_Stream0)
+;0800771c
+: IRQ67 (OTG_FS)
+;0800970c
+: IRQ25 (TIM1_UP_TIM10)
+;08009740
+: IRQ29 (TIM3)
+;08009764
+: IRQ50 (TIM5)
+
+All other interrupts and all exceptions point to code that just halts the CPU in a tight loop.
+
+=== Functions ===
+
+;08002cc8
+: Common code for all DMA IRQ handlers
+;0800b950
+: Main function
+
+=== SRAM data ===
+
+;20006958
+: State data for IRQ56 (DMA2_Stream0) handler
+;200069b8
+: State data for IRQ67 (OTG_FS) handler
+;20006de8
+: State data for IRQ29 (TIM3) handler
+;20006e60
+: State data for IRQ50 (TIM5) handler
+;20006ed8
+: State data for IRQ25 (TIM1_UP_TIM10) handler
+;20007000
+: State data for IRQ15 (DMA1_Stream4) handler
+;20007060
+: State data for IRQ14 (DMA1_Stream3) handler
