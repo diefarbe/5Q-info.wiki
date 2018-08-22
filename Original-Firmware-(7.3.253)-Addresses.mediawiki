@@ -56,6 +56,8 @@ The following address information relates to version 7.3.253 of the original fir
 
 == Specific code and data addresses ==
 
+Names in brackets refer to STM32F4xx_HAL_Driver symbols
+
 === Interrupt handlers ===
 
 ;0800102c
@@ -78,14 +80,16 @@ All other interrupts and all exceptions point to code that just halts the CPU in
 === Functions ===
 
 ;08002cc8
-: Common code for all DMA IRQ handlers
+: Common code for all DMA IRQ handlers [HAL_DMA_IRQHandler]
 ;0800b950
 : Main function
 
 === SRAM data ===
 
+;2000008c
+: [SystemCoreClock]
 ;20006958
-: State data for IRQ56 (DMA2_Stream0) handler
+: State data for IRQ56 (DMA2_Stream0) handler [DMA_HandleTypeDef]
 ;200069b8
 : State data for IRQ67 (OTG_FS) handler
 ;20006de8
@@ -95,6 +99,6 @@ All other interrupts and all exceptions point to code that just halts the CPU in
 ;20006ed8
 : State data for IRQ25 (TIM1_UP_TIM10) handler
 ;20007000
-: State data for IRQ15 (DMA1_Stream4) handler
+: State data for IRQ15 (DMA1_Stream4) handler [DMA_HandleTypeDef]
 ;20007060
-: State data for IRQ14 (DMA1_Stream3) handler
+: State data for IRQ14 (DMA1_Stream3) handler [DMA_HandleTypeDef]
