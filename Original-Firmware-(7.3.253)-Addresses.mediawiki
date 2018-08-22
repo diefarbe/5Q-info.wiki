@@ -81,6 +81,8 @@ All other interrupts and all exceptions point to code that just halts the CPU in
 
 ;08002cc8
 : Common code for all DMA IRQ handlers [HAL_DMA_IRQHandler]
+;08003870
+: Interrupt service routine for USB interrupts [HAL_PCD_IRQHandler]
 ;0800b950
 : Main function
 
@@ -91,7 +93,7 @@ All other interrupts and all exceptions point to code that just halts the CPU in
 ;20006958
 : State data for IRQ56 (DMA2_Stream0) handler [DMA_HandleTypeDef]
 ;200069b8
-: State data for IRQ67 (OTG_FS) handler
+: State data for IRQ67 (OTG_FS) handler [PCD_HandleTypeDef]
 ;20006de8
 : State data for IRQ29 (TIM3) handler
 ;20006e60
