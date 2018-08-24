@@ -81,6 +81,8 @@ All other interrupts and all exceptions point to code that just halts the CPU in
 
 ;08002cc8
 : Common code for all DMA IRQ handlers [HAL_DMA_IRQHandler]
+;08003284
+: [HAL_GPIO_Init]
 ;08003870
 : Interrupt service routine for USB interrupts [HAL_PCD_IRQHandler]
 ;0800b950
