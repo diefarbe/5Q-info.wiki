@@ -1,0 +1,51 @@
+The following GPIO setup is done by the original firmware on startup:
+{|
+!Port !!Pin !!Mode !!Pull up/down !!Speed !!Alternate function !!Initial value
+|-
+|rowspan="3"|A
+|8 ||push/pull || - ||very high || MCO_1 ||
+|-
+|9 ||open drain || - ||low || - ||H
+|-
+|10 ||push/pull || - ||high || - ||H
+|-
+|rowspan="2"|B
+|2 ||push/pull || - ||low || - ||L
+|-
+|12 ||push/pull || - ||low || - ||L
+|-
+|rowspan="8"|C
+|8 ||open drain || - ||low || - ||L
+|-
+|9 ||push/pull || - ||high || MCO_2 ||
+|-
+|10 ||push/pull || - ||very high || - ||H
+|-
+|11 ||input || - ||low || - ||
+|-
+|12 ||input || - ||low || - ||
+|-
+|13 ||input || - ||low || - ||
+|-
+|14 ||input || - ||low || - ||
+|-
+|15 ||input || - ||low || - ||
+|-
+|rowspan="1"|D
+|0-15 ||push/pull || - ||high || - ||H
+|-
+|rowspan="7"|E
+|0 ||push/pull || - ||medium || - ||H
+|-
+|1 ||push/pull || - ||medium || - ||H
+|-
+|2 ||push/pull || - ||high || - ||H
+|-
+|3 ||push/pull ||down ||high || - ||L 
+|-
+|4 ||push/pull || - ||low || - ||L
+|-
+|5 ||push/pull || - ||low || - ||L
+|-
+|15 ||push/pull || - ||very high || - ||L
+|}
