@@ -85,6 +85,8 @@ All other interrupts and all exceptions point to code that just halts the CPU in
 : [HAL_GPIO_Init]
 ;08003870
 : Interrupt service routine for USB interrupts [HAL_PCD_IRQHandler]
+;08006ef0
+: GPIO setup function (called from main)
 ;0800b950
 : Main function
 
