@@ -79,6 +79,8 @@ All other interrupts and all exceptions point to code that just halts the CPU in
 
 === Functions ===
 
+;08000dbc
+: Command dispatcher for feature reports
 ;08002cc8
 : Common code for all DMA IRQ handlers [HAL_DMA_IRQHandler]
 ;08003284
@@ -92,10 +94,26 @@ All other interrupts and all exceptions point to code that just halts the CPU in
 ;0800b950
 : Main function
 
+=== Feature report command handlers ===
+;08007978
+: Command 0x2a (kComQueryMeasurementData)
+;080079b0
+: Command 0x29 (kComQueryScanData)
+;080079e4
+: Command 0x2f (kComGetInfo)
+;0800b628
+: Command 0x11 (kComQueryFirmwareVersion)
+;0800b664
+: Command 0x1-0xc, 0xe-0x10, 0x12-0x19, 0x1b, 0x1d, 0x21-0x26, 0x28, 0x2b-0x2e, 0x30-0x35
+;0800b6f4
+: Command 0x1e (kComQuerySerialTime)
+
 === SRAM data ===
 
 ;2000008c
 : [SystemCoreClock]
+;20006614
+: Feature report data from host
 ;20006958
 : State data for IRQ56 (DMA2_Stream0) handler [DMA_HandleTypeDef]
 ;200069b8
