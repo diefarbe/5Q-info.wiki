@@ -80,7 +80,7 @@ All other interrupts and all exceptions point to code that just halts the CPU in
 === Functions ===
 
 ;08000dbc
-: Command dispatcher for feature reports
+: Reply dispatcher for feature reports - this function prepares the reply feature reports for specific commands
 ;08002cc8
 : Common code for all DMA IRQ handlers [HAL_DMA_IRQHandler]
 ;08003284
@@ -94,7 +94,7 @@ All other interrupts and all exceptions point to code that just halts the CPU in
 ;0800b950
 : Main function
 
-=== Feature report command handlers ===
+=== Feature report reply handlers ===
 ;08007978
 : Command 0x2a (kComQueryMeasurementData)
 ;080079b0
