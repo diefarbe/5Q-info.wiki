@@ -116,7 +116,7 @@ All other interrupts and all exceptions point to code that just halts the CPU in
 : Feature report data from host
 ;20006694
 : Feature report data from keyboard
-:2000681e
+;2000681e
 : Internal key matrix scan data (40 bytes)
 ;20006958
 : State data for IRQ56 (DMA2_Stream0) handler [DMA_HandleTypeDef]
