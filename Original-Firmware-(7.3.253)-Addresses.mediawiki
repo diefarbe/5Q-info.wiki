@@ -2,9 +2,9 @@ The following address information relates to version 7.3.253 of the original fir
 
 == Flash layout ==
 {|
-|Start address
-|Contents
-|Size
+!Start address
+!Contents
+!Size
 |-
 |08000000
 |Interrupt vectors
@@ -37,9 +37,9 @@ The following address information relates to version 7.3.253 of the original fir
 
 == SRAM layout ==
 {|
-|Start address
-|Contents
-|Size
+!Start address
+!Contents
+!Size
 |-
 |20000000
 |Initialized data (unpacked from 0800c900 at reset)
@@ -134,12 +134,50 @@ All other interrupts and all exceptions point to code that just halts the CPU in
 
 === SRAM data ===
 
+;20000020
+: Storage for leftover byte when firmware flashing doesn't have enough data for a 16-bit word at the end
+;20000068
+: Data upload state {|
+!Offset !!Datatype !!Use
+|-
+|0 ||uint8_t ||Operation complete
+|-
+|4 ||uint8_t ||Error code
+|-
+|5 ||uint8_t ||Last sequence number from host
+|-
+|9 ||uint8_t ||Number of bytes to flash in current report
+|-
+|0xe ||uint16_t ||Current block number
+|-
+|0x10 ||uint16_t ||Previous block number for firmware upload
+|-
+|0x12 ||uint16_t ||Previous block number for macro upload
+|-
+|0x14 ||uint32_t ||Current address(?) for macro upload
+|-
+|0x18 ||uint32_t ||Current flash address for firmware upload
+|-
+|0x1c ||uint16_t ||Parameter from macro upload setup packet byte 4-5
+|-
+|0x1e ||uint16_t ||Parameter from macro upload setup packet byte 6-7
+|-
+|0x20 ||uint8_t[4] ||Parameters from macro upload setup packet bytes 3 and 8-10
+|}
 ;2000008c
 : [SystemCoreClock]
 ;20006614
 : Feature report data from host
 ;20006694
 : Feature report data from keyboard
+;200066d4
+: Firmware information from fw upload setup packet {|
+!Offset !!Datatype !!Use
+|-
+|0 ||uint16_t ||Total fw size in bytes (16 least significant bits)
+|-
+|2 ||uint16_t ||Total number of 57 byte packets in upload
+|}
 ;2000681e
 : Internal key matrix scan data (40 bytes)
 ;20006958
