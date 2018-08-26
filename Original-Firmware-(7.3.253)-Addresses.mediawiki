@@ -80,7 +80,7 @@ All other interrupts and all exceptions point to code that just halts the CPU in
 === Functions ===
 
 ;08000dbc
-: Reply dispatcher for feature reports - this function prepares the reply feature reports for specific commands
+: Command dispatcher for feature reports
 ;08002cc8
 : Common code for all DMA IRQ handlers [HAL_DMA_IRQHandler]
 ;08003284
@@ -94,19 +94,43 @@ All other interrupts and all exceptions point to code that just halts the CPU in
 ;0800b950
 : Main function
 
-=== Feature report reply handlers ===
+=== Feature report command handlers ===
 ;08007978
 : Command 0x2a (kComQueryMeasurementData)
 ;080079b0
 : Command 0x29 (kComQueryScanData)
 ;080079e4
 : Command 0x2f (kComGetInfo)
+;080082a0
+: Command 0x30 (kComFirmwareUpgrade)
+;080088cc
+: Command 0x2c (kComSetBackgroundEffect)
+;080088ec
+: Command 0x28 (kComSetLedEffect)
+;08008a54
+: Command 0x2b (kComSetLedGain)
+;08008be0
+: Command 0x2d (kComSetSyncronizeLEDStart)
+;0800b4ec
+: Command 0x9 (kComFirmwareDataPacket)
+;0800b4d0
+: Command 0xfa-0xfe (?)
 ;0800b628
 : Command 0x11 (kComQueryFirmwareVersion)
-;0800b664
-: Command 0x1-0xc, 0xe-0x10, 0x12-0x19, 0x1b, 0x1d, 0x21-0x26, 0x28, 0x2b-0x2e, 0x30-0x35
+:0800b694
+: Command 0xb (kComMacroDataPacket)
 ;0800b6f4
 : Command 0x1e (kComQuerySerialTime)
+;0800b72c
+: Command 0x17 (kComSetName)
+;0800b774
+: Command 0x13 and 0x25 (kComSetPasswd and kComresetMouse)
+;0800b808
+: Command 0x1d (kComSetSerialTime)
+;0800b828
+: Command 0x8 (kComFirmwareDlSetup)
+;0800b884
+: Command 0xa (kComMacroDlSetup)
 
 === SRAM data ===
 
