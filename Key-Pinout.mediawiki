@@ -22,7 +22,7 @@ Each of these keys live in an ADC channel
 |3
 |-
 |PA06
-|Right Alt , ?  , ; , Right Win, F8, 0, P, F9, -, left bracket, right bracket, quot,  =
+|Right Alt , ?  , ; , Right Win, F8, 0, P, F9, -, left bracket, right bracket, quot,  =, UK # (left of enter)
 |4
 |-
 |PA07
