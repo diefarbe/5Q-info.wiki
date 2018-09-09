@@ -6,7 +6,7 @@ Each of these keys live in an ADC channel
 !Row
 |-
 |PA02
-|~ `,capslock, left shift, left ctl, left win, Z, A, Q, 1, ESC, 2, f1
+|~ `,capslock, left shift, left ctl, left win, Z, A, Q, 1, ESC, 2, f1, tab, UK \ (left of Z)
 |0
 |-
 |PA03
@@ -30,15 +30,15 @@ Each of these keys live in an ADC channel
 |5
 |-
 |PB00
-|PRTSCR, up, down, right, left, scrlck, pause, pgup, pgdown, numlock, numpad 7, numpad 4, numpad 1
+|PRTSCR, up, down, right, left, scrlck, pause, pgup, pgdown, numlock, numpad 7, numpad 4, numpad 1, home
 |6
 |-
 |PB01
-|divide, numpad 8, numpad 5, numpad 2, numpad 0, numpad 9, numpad 6, numpad 3, numpad del
+|divide, numpad 8, numpad 5, numpad 2, numpad 0, numpad 9, numpad 6, numpad 3, numpad del, Macro1, Macro2
 |7
 |-
 |PC00
-|multiply, subtract, add, numpad enter
+|multiply, subtract, add, numpad enter, Macro3, Q-Knob
 |8
 |-
 |}
