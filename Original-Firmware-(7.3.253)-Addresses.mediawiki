@@ -180,6 +180,26 @@ All other interrupts and all exceptions point to code that just halts the CPU in
 |}
 ;2000681e
 : Internal key matrix scan data (40 bytes)
+;20006910
+: State data for ADC driver [ADC_HandleTypeDef] {|
+!Field !!Value
+|-
+|Instance ||ADC1_BASE
+|-
+|Init.ClockPrescaler ||ADC_CLOCK_SYNC_PCLK_DIV2
+|-
+|Init.Resolution ||ADC_RESOLUTION_12B
+|-
+|Init.DataAlign ||ADC_DATAALIGN_RIGHT
+|-
+|Init.ScanConvMode ||ENABLE
+|-
+|Init.ContinuousConvMode ||DISABLE
+|-
+|Init.NbrOfConversion ||12
+|-
+|Init.DMAContinuousRequests ||ENABLE
+|}
 ;20006958
 : State data for IRQ56 (DMA2_Stream0) handler [DMA_HandleTypeDef]
 ;200069b8
