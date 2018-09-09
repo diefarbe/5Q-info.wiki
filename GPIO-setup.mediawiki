@@ -2,19 +2,25 @@ The following GPIO setup is done by the original firmware on startup:
 {|
 !Port !!Pin !!Mode !!Pull up/down !!Speed !!Alternate function !!Initial value
 |-
-|rowspan="3"|A
+|rowspan="4"|A
+|0-7 ||analog || - || - || ADC1 ||
+|-
 |8 ||push/pull || - ||very high || MCO_1 ||
 |-
 |9 ||open drain || - ||low || - ||H
 |-
 |10 ||push/pull || - ||high || - ||H
 |-
-|rowspan="2"|B
+|rowspan="3"|B
+|0-1 ||analog || - || - || ADC1 ||
+|-
 |2 ||push/pull || - ||low || - ||L
 |-
 |12 ||push/pull || - ||low || - ||L
 |-
-|rowspan="8"|C
+|rowspan="9"|C
+|0-5 ||analog || - || - || ADC1 ||
+|-
 |8 ||open drain || - ||low || - ||L
 |-
 |9 ||push/pull || - ||high || MCO_2 ||
