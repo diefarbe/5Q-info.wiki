@@ -1,3 +1,5 @@
+
+Each of these keys live in an ADC channel
 {|
 !Pin
 !Keys
