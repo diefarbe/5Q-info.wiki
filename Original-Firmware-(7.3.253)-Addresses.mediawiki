@@ -190,6 +190,8 @@ All other interrupts and all exceptions point to code that just halts the CPU in
 |}
 ;2000008c
 : [SystemCoreClock]
+;20000093
+: Which of the two 20-byte buffers at 0x2000681e is currently being updated (0 or 1, toggles on each completed scan)
 ;20000414
 : ADC1 DMA buffer (uint16_t[12])
 ;20006614
