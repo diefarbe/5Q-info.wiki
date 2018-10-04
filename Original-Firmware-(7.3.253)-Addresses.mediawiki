@@ -99,8 +99,18 @@ All other interrupts and all exceptions point to code that just halts the CPU in
 : [HAL_GPIO_WritePin]
 ;08003870
 : Interrupt service routine for USB interrupts [HAL_PCD_IRQHandler]
+;08004d44
+: [HAL_TIMEx_MasterConfigSynchronization]
+;08004dfc
+: [HAL_TIM_Base_Init]
+;08004e34
+: [HAL_TIM_Base_MspInit]
+;08004f5e
+: [HAL_TIM_ConfigClockSource]
 ;08006ef0
 : GPIO setup function (called from main)
+;080097a8
+: [TIM_Base_SetConfig]
 ;0800b950
 : Main function
 
@@ -215,11 +225,23 @@ All other interrupts and all exceptions point to code that just halts the CPU in
 ;200069b8
 : State data for IRQ67 (OTG_FS) handler [PCD_HandleTypeDef]
 ;20006de8
-: State data for IRQ29 (TIM3) handler
+: State data for IRQ29 (TIM3) handler [TIM_HandleTypeDef]
 ;20006e60
-: State data for IRQ50 (TIM5) handler
+: State data for IRQ50 (TIM5) handler [TIM_HandleTypeDef] {|
+!Field !!Value
+|-
+|Instance ||TIM5_BASE
+|-
+|Init.Prescaler ||83 
+|-
+|Init.CounterMode ||TIM_COUNTERMODE_UP 
+|-
+|Init.Period ||99 
+|-
+|Init.ClockDivision ||TIM_CLOCKDIVISION_DIV1 
+|}
 ;20006ed8
-: State data for IRQ25 (TIM1_UP_TIM10) handler
+: State data for IRQ25 (TIM1_UP_TIM10) handler [TIM_HandleTypeDef]
 ;20007000
 : State data for IRQ15 (DMA1_Stream4) handler [DMA_HandleTypeDef]
 ;20007060
