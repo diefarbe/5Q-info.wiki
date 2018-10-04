@@ -89,6 +89,8 @@ All other interrupts and all exceptions point to code that just halts the CPU in
 : [HAL_ADC_Init]
 ;08002a8c
 : [HAL_ADC_MspInit]
+;08002b74
+: [HAL_ADC_Start_DMA]
 ;08002cc8
 : Common code for all DMA IRQ handlers [HAL_DMA_IRQHandler]
 ;08002e70
@@ -105,6 +107,8 @@ All other interrupts and all exceptions point to code that just halts the CPU in
 : [HAL_TIM_Base_Init]
 ;08004e34
 : [HAL_TIM_Base_MspInit]
+;08004f1a
+: [HAL_TIM_Base_Start_IT]
 ;08004f5e
 : [HAL_TIM_ConfigClockSource]
 ;08006ef0
@@ -186,6 +190,8 @@ All other interrupts and all exceptions point to code that just halts the CPU in
 |}
 ;2000008c
 : [SystemCoreClock]
+;20000414
+: ADC1 DMA buffer (uint16_t[12])
 ;20006614
 : Feature report data from host
 ;20006694
