@@ -266,6 +266,8 @@ All other interrupts and all exceptions point to code that just halts the CPU in
 |}
 ;20006ed8
 : State data for IRQ25 (TIM1_UP_TIM10) handler [TIM_HandleTypeDef]
+;20006f50
+: Handle for SPI1 [SPI_HandleTypeDef]
 ;20007000
 : State data for IRQ15 (DMA1_Stream4) handler [DMA_HandleTypeDef]
 ;20007060
