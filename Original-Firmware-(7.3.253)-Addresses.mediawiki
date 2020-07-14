@@ -250,7 +250,7 @@ All other interrupts and all exceptions point to code that just halts the CPU in
 |-
 |20 || uint16_t || startDelay
 |-
-|22 || uint16_t || ?
+|22 || uint16_t || delay
 |-
 |24 || uint16_t || effectFlag
 |}
