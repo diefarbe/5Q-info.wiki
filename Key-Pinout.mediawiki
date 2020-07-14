@@ -46,3 +46,5 @@ Each of these keys live in an ADC channel
 |9
 |-
 |}
+
+PD02-PD15 are used to select which key in a row to probe, by pulling the signal corresponding to the desired column low.
