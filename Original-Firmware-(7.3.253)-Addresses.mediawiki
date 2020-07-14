@@ -81,6 +81,8 @@ All other interrupts and all exceptions point to code that just halts the CPU in
 
 ;08000340
 : [ADC_Init]
+;080008dc
+: Output a byte to USB the feature report reply buffer (0x20006694)
 ;08000dbc
 : Command dispatcher for feature reports
 ;08002690
@@ -119,6 +121,8 @@ All other interrupts and all exceptions point to code that just halts the CPU in
 : GPIO setup function (called from main)
 ;080097a8
 : [TIM_Base_SetConfig]
+;0800a9a0
+: Prepare USB feature report reply (clears the buffer and inserts the three first bytes)
 ;0800b950
 : Main function
 
@@ -145,7 +149,7 @@ All other interrupts and all exceptions point to code that just halts the CPU in
 : Command 0xfa-0xfe (?)
 ;0800b628
 : Command 0x11 (kComQueryFirmwareVersion)
-:0800b694
+;0800b694
 : Command 0xb (kComMacroDataPacket)
 ;0800b6f4
 : Command 0x1e (kComQuerySerialTime)
@@ -173,16 +177,22 @@ All other interrupts and all exceptions point to code that just halts the CPU in
 ;2000002c
 : Pointer to ADC handle (0x20006910)
 ;20000068
-: Data upload state {|
+: Global state {|
 !Offset !!Datatype !!Use
 |-
 |0 ||uint8_t ||Operation complete
+|-
+|1 ||uint8_t ||Feature report reply buffer (20006694) write position
 |-
 |4 ||uint8_t ||Error code
 |-
 |5 ||uint8_t ||Last sequence number from host
 |-
+|8 ||uint8_t ||Sequence number for reply
+|-
 |9 ||uint8_t ||Number of bytes to flash in current report
+|-
+|0xa ||uint8_t ||Number of commands processed
 |-
 |0xe ||uint16_t ||Current block number
 |-
