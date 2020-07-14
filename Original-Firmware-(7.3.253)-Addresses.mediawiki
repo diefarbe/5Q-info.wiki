@@ -222,6 +222,46 @@ All other interrupts and all exceptions point to code that just halts the CPU in
 : ADC1 DMA buffer (uint16_t[12]) rank 1-12, with the following channel order: { CHx, CH1-CH10, CH0 }
 ;2000042c
 : Demultiplexed record of CHx above, updated in a round-robin fashion (uint16_t[11]).  The entries are { CH11, CH12, CH13, CH15.0, CH14.0, CH15.1, CH14.1, CH15.2, CH14.2, CH15.3, CH14.3 }  The subchannels on CH14 and CH15 are selected with GPIO PE0 and PE1 (connected to an external two-channel analog mux, presumably).
+;2000105c
+: RGB channel 0 effect id, one uint16_t per key (216 keys)
+;200013bc
+: RGB channel 0 effect data, 26 bytes per key (216 keys) {|
+!Offset !!Datatype !!Use
+|-
+|0 || uint16_t || upMaximumLevel
+|-
+|2 || uint16_t || upIncrement
+|-
+|4 || uint16_t || upIncrementDelay
+|-
+|6 || uint16_t || upHoldLevel
+|-
+|8 || uint16_t || upHoldDelay
+|-
+|10 || uint16_t || downMinimumLevel
+|-
+|12 || uint16_t || downDecrement
+|-
+|14 || uint16_t || downDecrementDelay
+|-
+|16 || uint16_t || downHoldLevel
+|-
+|18 || uint16_t || downHoldDelay
+|-
+|20 || uint16_t || startDelay
+|-
+|22 || uint16_t || ?
+|-
+|24 || uint16_t || effectFlag
+|}
+;20002d40
+: RGB channel 1 effect id, same format as 2000105c
+;200030a0
+: RGB channel 1 effect data, same format as 200013bc
+;20004a24
+: RGB channel 2 effect id, same format as 2000105c
+;20004d84
+: RGB channel 2 effect data, same format as 200013bc
 ;20006614
 : Feature report data from host
 ;20006694
