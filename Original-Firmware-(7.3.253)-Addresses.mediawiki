@@ -381,6 +381,8 @@ All other interrupts and all exceptions point to code that just halts the CPU in
 |}
 ;20006f50
 : Handle for SPI1 [SPI_HandleTypeDef]
+;20006fa8
+: Handle for SPI2 [SPI_HandleTypeDef]
 ;20007000
 : State data for IRQ15 (DMA1_Stream4) handler [DMA_HandleTypeDef]
 ;20007060
