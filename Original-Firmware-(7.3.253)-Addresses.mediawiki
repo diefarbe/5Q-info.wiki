@@ -171,7 +171,9 @@ All other interrupts and all exceptions point to code that just halts the CPU in
 === R/O data tables ===
 
 ;0800c31a
-: Keyboard scan position to LED number mapping, 130 bytes (one byte per scan position, 13 columns of 10 rows, column major order)
+: Keyboard scan position to LED number + 1 mapping, 130 bytes (one byte per scan position, 13 columns of 10 rows, column major order).  0 indicates unused position, >= 216 indicates a meta LED, see below
+;0800c3a8
+: Meta LED table for keys mapping to multiple LEDs.  4 bytes for each of the meta LED codes 216-219, with LED numer + 1 or 0 padding for meta keys with fewer than 4 LEDs.
 
 === SRAM data ===
 
