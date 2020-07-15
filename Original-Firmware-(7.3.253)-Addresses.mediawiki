@@ -117,6 +117,8 @@ All other interrupts and all exceptions point to code that just halts the CPU in
 : [HAL_TIM_Base_Start_IT]
 ;08004f5e
 : [HAL_TIM_ConfigClockSource]
+;0800519e
+: [HAL_TIM_IRQHandler]
 ;0800604c
 : Update the LED effect for a channel/led when <code>effectId</code> is 2.  See [[LED effect algorithm]] for details.  r0=channel, r1=led number
 ;08006144
@@ -125,6 +127,8 @@ All other interrupts and all exceptions point to code that just halts the CPU in
 : GPIO setup function (called from main)
 ;080097a8
 : [TIM_Base_SetConfig]
+;08009a48
+: Service routine for TIM10 update interrupt.  Updates the LEDs.
 ;0800a9a0
 : Prepare USB feature report reply (clears the buffer and inserts the three first bytes)
 ;0800b950
@@ -317,6 +321,8 @@ All other interrupts and all exceptions point to code that just halts the CPU in
 : State data for IRQ56 (DMA2_Stream0) handler [DMA_HandleTypeDef]
 ;200069b8
 : State data for IRQ67 (OTG_FS) handler [PCD_HandleTypeDef]
+;20006d70
+: State data for TIM1, serviced by IRQ25 (TIM1_UP_TIM10) [TIM_HandleTypeDef]
 ;20006de8
 : State data for IRQ29 (TIM3) handler [TIM_HandleTypeDef]
 ;20006e60
@@ -334,7 +340,7 @@ All other interrupts and all exceptions point to code that just halts the CPU in
 |Init.ClockDivision ||TIM_CLOCKDIVISION_DIV1 
 |}
 ;20006ed8
-: State data for IRQ25 (TIM1_UP_TIM10) handler [TIM_HandleTypeDef]
+: State data for TIM10, serviced by IRQ25 (TIM1_UP_TIM10) handler [TIM_HandleTypeDef]
 ;20006f50
 : Handle for SPI1 [SPI_HandleTypeDef]
 ;20007000
