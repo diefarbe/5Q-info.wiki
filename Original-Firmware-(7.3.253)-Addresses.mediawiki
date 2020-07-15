@@ -117,6 +117,8 @@ All other interrupts and all exceptions point to code that just halts the CPU in
 : [HAL_TIM_Base_Start_IT]
 ;08004f5e
 : [HAL_TIM_ConfigClockSource]
+;08005050
+: [HAL_TIM_Encoder_Init]
 ;0800519e
 : [HAL_TIM_IRQHandler]
 ;0800604c
@@ -322,9 +324,33 @@ All other interrupts and all exceptions point to code that just halts the CPU in
 ;200069b8
 : State data for IRQ67 (OTG_FS) handler [PCD_HandleTypeDef]
 ;20006d70
-: State data for TIM1, serviced by IRQ25 (TIM1_UP_TIM10) [TIM_HandleTypeDef]
+: State data for TIM1, serviced by IRQ25 (TIM1_UP_TIM10) [TIM_HandleTypeDef] {|
+!Field !!Value
+|-
+|Instance ||TIM1_BASE
+|-
+|Init.Prescaler ||0 
+|-
+|Init.CounterMode ||TIM_COUNTERMODE_UP 
+|-
+|Init.Period ||99 
+|-
+|Init.ClockDivision ||TIM_CLOCKDIVISION_DIV1 
+|}
 ;20006de8
-: State data for IRQ29 (TIM3) handler [TIM_HandleTypeDef]
+: State data for IRQ29 (TIM3) handler [TIM_HandleTypeDef] {|
+!Field !!Value
+|-
+|Instance ||TIM3_BASE
+|-
+|Init.Prescaler ||0 
+|-
+|Init.CounterMode ||TIM_COUNTERMODE_UP 
+|-
+|Init.Period ||255 
+|-
+|Init.ClockDivision ||TIM_CLOCKDIVISION_DIV1 
+|}
 ;20006e60
 : State data for IRQ50 (TIM5) handler [TIM_HandleTypeDef] {|
 !Field !!Value
@@ -340,7 +366,19 @@ All other interrupts and all exceptions point to code that just halts the CPU in
 |Init.ClockDivision ||TIM_CLOCKDIVISION_DIV1 
 |}
 ;20006ed8
-: State data for TIM10, serviced by IRQ25 (TIM1_UP_TIM10) handler [TIM_HandleTypeDef]
+: State data for TIM10, serviced by IRQ25 (TIM1_UP_TIM10) handler [TIM_HandleTypeDef] {|
+!Field !!Value
+|-
+|Instance ||TIM10_BASE
+|-
+|Init.Prescaler ||4 
+|-
+|Init.CounterMode ||TIM_COUNTERMODE_UP 
+|-
+|Init.Period ||55999 
+|-
+|Init.ClockDivision ||TIM_CLOCKDIVISION_DIV1 
+|}
 ;20006f50
 : Handle for SPI1 [SPI_HandleTypeDef]
 ;20007000
