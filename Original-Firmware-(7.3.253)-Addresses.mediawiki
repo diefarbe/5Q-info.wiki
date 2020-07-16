@@ -61,11 +61,11 @@ Names in brackets refer to STM32F4xx_HAL_Driver symbols
 === Interrupt handlers ===
 
 ;0800102c
-: IRQ14 (DMA1_Stream3)
+: IRQ14 (DMA1_Stream3, SPI2_RX)
 ;08001038
-: IRQ15 (DMA1_Stream4)
+: IRQ15 (DMA1_Stream4, SPI2_TX)
 ;08001044
-: IRQ56 (DMA2_Stream0)
+: IRQ56 (DMA2_Stream0, ADC1)
 ;0800771c
 : IRQ67 (OTG_FS)
 ;0800970c
@@ -336,7 +336,7 @@ All other interrupts and all exceptions point to code that just halts the CPU in
 |Init.DMAContinuousRequests ||ENABLE
 |}
 ;20006958
-: State data for IRQ56 (DMA2_Stream0) handler [DMA_HandleTypeDef]
+: State data for IRQ56 (DMA2_Stream0, ADC1) handler [DMA_HandleTypeDef]
 ;200069b8
 : State data for IRQ67 (OTG_FS) handler [PCD_HandleTypeDef]
 ;20006d70
@@ -400,6 +400,6 @@ All other interrupts and all exceptions point to code that just halts the CPU in
 ;20006fa8
 : Handle for SPI2 [SPI_HandleTypeDef]
 ;20007000
-: State data for IRQ15 (DMA1_Stream4) handler [DMA_HandleTypeDef]
+: State data for IRQ15 (DMA1_Stream4, SPI2_TX) handler [DMA_HandleTypeDef]
 ;20007060
-: State data for IRQ14 (DMA1_Stream3) handler [DMA_HandleTypeDef]
+: State data for IRQ14 (DMA1_Stream3, SPI2_RX) handler [DMA_HandleTypeDef]
