@@ -193,7 +193,7 @@ All other interrupts and all exceptions point to code that just halts the CPU in
 ;0800c3a8
 : Meta LED table for keys mapping to multiple LEDs.  4 bytes for each of the meta LED codes 216-219, with LED numer + 1 or 0 padding for meta keys with fewer than 4 LEDs.
 ;0800c3b8
-: Logical LED to physical LED channel and index mapping table.  A pair of bytes <physical index, physical channel> for each logical LED number and channel (216*3 pairs, 1296 bytes).
+: Logical LED to physical LED channel and index mapping table.  A pair of bytes &lt;physical index, physical channel&gt; for each logical LED number and channel (216*3 pairs, 1296 bytes).
 
 === SRAM data ===
 
