@@ -2,7 +2,7 @@ The following GPIO setup is done by the original firmware on startup:
 {|
 !Port !!Pin !!Mode !!Pull up/down !!Speed !!Alternate function !!Initial value
 |-
-|rowspan="4"|A
+|rowspan="5"|A
 |0-7 ||analog || - || - || ADC1 ||
 |-
 |8 ||push/pull || - ||very high || MCO_1 ||
@@ -11,10 +11,18 @@ The following GPIO setup is done by the original firmware on startup:
 |-
 |10 ||push/pull || - ||high || - ||H
 |-
-|rowspan="3"|B
+|15 ||push/pull || - ||medium || - || -
+|-
+|rowspan="6"|B
 |0-1 ||analog || - || - || ADC1 ||
 |-
 |2 ||push/pull || - ||low || - ||L
+|-
+|3 ||push/pull || - ||high || SPI1 (SCK) ||
+|-
+|4 ||push/pull || - ||high || SPI1 (MISO) ||
+|-
+|5 ||push/pull || - ||high || SPI1 (MOSI) ||
 |-
 |12 ||push/pull || - ||low || - ||L
 |-
