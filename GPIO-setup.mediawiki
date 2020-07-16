@@ -18,11 +18,11 @@ The following GPIO setup is done by the original firmware on startup:
 |-
 |2 ||push/pull || - ||low || - ||L
 |-
-|3 ||push/pull || - ||high || SPI1 (SCK) ||
+|3 ||push/pull || - ||high || SPI1_SCK ||
 |-
-|4 ||push/pull || - ||high || SPI1 (MISO) ||
+|4 ||push/pull || - ||high || SPI1_MISO ||
 |-
-|5 ||push/pull || - ||high || SPI1 (MOSI) ||
+|5 ||push/pull || - ||high || SPI1_MOSI ||
 |-
 |12 ||push/pull || - ||low || - ||L
 |-
