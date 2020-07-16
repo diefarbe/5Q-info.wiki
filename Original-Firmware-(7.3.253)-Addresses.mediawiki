@@ -113,6 +113,8 @@ All other interrupts and all exceptions point to code that just halts the CPU in
 : [HAL_SPI_Receive]
 ;080049c8
 : [HAL_SPI_TransmitReceive]
+;08004ba0
+: [HAL_SPI_TransmitReceive_DMA]
 ;08004d44
 : [HAL_TIMEx_MasterConfigSynchronization]
 ;08004dfc
@@ -182,10 +184,16 @@ All other interrupts and all exceptions point to code that just halts the CPU in
 
 === R/O data tables ===
 
+;800bd30
+: Brightness table A, 104 bytes with values from 0x19 to 0xff at index 1-100
+;800bd98
+: Brightness table B, 104 bytes with values from 0x06 to 0x40 at index 1-100
 ;0800c31a
 : Keyboard scan position to LED number + 1 mapping, 130 bytes (one byte per scan position, 13 columns of 10 rows, column major order).  0 indicates unused position, >= 216 indicates a meta LED, see below
 ;0800c3a8
 : Meta LED table for keys mapping to multiple LEDs.  4 bytes for each of the meta LED codes 216-219, with LED numer + 1 or 0 padding for meta keys with fewer than 4 LEDs.
+;0800c3b8
+: Logical LED to physical LED channel and index mapping table.  A pair of bytes <physical index, physical channel> for each logical LED number and channel (216*3 pairs, 1296 bytes).
 
 === SRAM data ===
 
