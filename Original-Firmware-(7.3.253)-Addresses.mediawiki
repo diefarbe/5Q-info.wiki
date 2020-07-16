@@ -107,6 +107,12 @@ All other interrupts and all exceptions point to code that just halts the CPU in
 : Interrupt service routine for USB interrupts [HAL_PCD_IRQHandler]
 ;0800454e
 : [HAL_SPI_Init]
+;08004860
+: [HAL_SPI_Transmit]
+;0800470c
+: [HAL_SPI_Receive]
+;080049c8
+: [HAL_SPI_TransmitReceive]
 ;08004d44
 : [HAL_TIMEx_MasterConfigSynchronization]
 ;08004dfc
