@@ -13,7 +13,7 @@ The following GPIO setup is done by the original firmware on startup:
 |-
 |15 ||push/pull || - ||medium || - || -
 |-
-|rowspan="6"|B
+|rowspan="9"|B
 |0-1 ||analog || - || - || ADC1 ||
 |-
 |2 ||push/pull || - ||low || - ||L
@@ -25,6 +25,12 @@ The following GPIO setup is done by the original firmware on startup:
 |5 ||push/pull || - ||high || SPI1_MOSI ||
 |-
 |12 ||push/pull || - ||low || - ||L
+|-
+|13 ||push/pull || - ||high || SPI2_SCK ||
+|-
+|14 ||push/pull || - ||very high || SPI2_MISO ||
+|-
+|15 ||push/pull || - ||high || SPI2_MOSI ||
 |-
 |rowspan="9"|C
 |0-5 ||analog || - || - || ADC1 ||
