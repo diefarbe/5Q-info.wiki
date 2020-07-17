@@ -119,6 +119,16 @@ All other interrupts and all exceptions point to code that just halts the CPU in
 : Interrupt service routine for USB interrupts [HAL_PCD_IRQHandler]
 ;08003e70
 : [HAL_RCCEx_PeriphCLKConfig]
+;08003fd4
+: [HAL_RCC_ClockConfig]
+;08004154
+: [HAL_RCC_EnableCSS]
+;08004160
+: [HAL_RCC_GetHCLKFreq]
+;080041dc
+: [HAL_RCC_MCOConfig]
+;08004268
+: [HAL_RCC_OscConfig]
 ;0800454e
 : [HAL_SPI_Init]
 ;080045d0
@@ -131,6 +141,8 @@ All other interrupts and all exceptions point to code that just halts the CPU in
 : [HAL_SPI_TransmitReceive]
 ;08004ba0
 : [HAL_SPI_TransmitReceive_DMA]
+;08004cb4
+: [HAL_SYSTICK_CLKSourceConfig]
 ;08004cce
 : [HAL_SYSTICK_Config]
 ;08004d44
