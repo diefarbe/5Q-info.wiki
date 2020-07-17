@@ -125,6 +125,8 @@ All other interrupts and all exceptions point to code that just halts the CPU in
 : [HAL_RCC_EnableCSS]
 ;08004160
 : [HAL_RCC_GetHCLKFreq]
+;0800416c
+: [HAL_RCC_GetSysClockFreq]
 ;080041dc
 : [HAL_RCC_MCOConfig]
 ;08004268
