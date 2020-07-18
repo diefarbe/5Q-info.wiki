@@ -32,8 +32,12 @@ The following GPIO setup is done by the original firmware on startup:
 |-
 |15 ||push/pull || - ||high || SPI2_MOSI ||
 |-
-|rowspan="9"|C
+|rowspan="11"|C
 |0-5 ||analog || - || - || ADC1 ||
+|-
+|6 ||push/pull || - ||low || TIM3_CH1 ||
+|-
+|7 ||push/pull || - ||low || TIM3_CH2 ||
 |-
 |8 ||open drain || - ||low || - ||L
 |-
