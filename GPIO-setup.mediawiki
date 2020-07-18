@@ -17,7 +17,7 @@ The following GPIO setup is done by the original firmware on startup:
 |-
 |15 ||push/pull || - ||medium || - || -
 |-
-|rowspan="9"|B
+|rowspan="14"|B
 |0-1 ||analog || - || - || ADC1 ||
 |-
 |2 ||push/pull || - ||low || - ||L
@@ -27,6 +27,16 @@ The following GPIO setup is done by the original firmware on startup:
 |4 ||push/pull || - ||high || SPI1_MISO ||
 |-
 |5 ||push/pull || - ||high || SPI1_MOSI ||
+|-
+|6 ||push/pull || - ||medium || TIM4_CH1 ||
+|-
+|7 ||push/pull || - ||medium || TIM4_CH2 ||
+|-
+|8 ||push/pull || - ||medium || TIM10_CH1 ||
+|-
+|9 ||push/pull || - ||high || TIM11_CH1 ||
+|-
+|10 ||push/pull || - ||medium || TIM2_CH3 ||
 |-
 |12 ||push/pull || - ||low || - ||L
 |-
@@ -62,7 +72,7 @@ The following GPIO setup is done by the original firmware on startup:
 |rowspan="1"|D
 |0-15 ||push/pull || - ||high || - ||H
 |-
-|rowspan="7"|E
+|rowspan="16"|E
 |0 ||push/pull || - ||medium || - ||H
 |-
 |1 ||push/pull || - ||medium || - ||H
@@ -74,6 +84,25 @@ The following GPIO setup is done by the original firmware on startup:
 |4 ||push/pull || - ||low || - ||L
 |-
 |5 ||push/pull || - ||low || - ||L
+|-
+|6 ||push/pull || - ||medium || TIM9_CH2 ||
+|-
+|7
+|colspan="5"|Dynamically set as output or input by main loop
+|-
+|8 ||push/pull || - ||high || TIM1_CH1N ||
+|-
+|9 ||push/pull || - ||high || TIM1_CH1 ||
+|-
+|10 ||push/pull || - ||high || TIM1_CH2N ||
+|-
+|11 ||push/pull || - ||high || TIM1_CH2 ||
+|-
+|12 ||push/pull || - ||high || TIM1_CH3N ||
+|-
+|13 ||push/pull || - ||high || TIM1_CH3 ||
+|-
+|14 ||push/pull || - ||high || TIM1_CH4 ||
 |-
 |15 ||push/pull || - ||very high || - ||L
 |}
