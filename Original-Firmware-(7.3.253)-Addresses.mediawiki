@@ -111,12 +111,18 @@ All other interrupts and all exceptions point to code that just halts the CPU in
 : [HAL_InitTick]
 ;080034f0
 : [HAL_MspInit]
+;8003548
+: [HAL_NVIC_EnableIRQ]
 ;08003560
 : [HAL_NVIC_SetPriority]
 ;080035a0
 : [HAL_NVIC_SetPriorityGrouping]
 ;08003870
 : Interrupt service routine for USB interrupts [HAL_PCD_IRQHandler]
+;08003c80
+: [HAL_PCD_Init]
+;08003d40
+: [HAL_PCD_MspInit]
 ;08003e70
 : [HAL_RCCEx_PeriphCLKConfig]
 ;08003fd4
@@ -159,6 +165,8 @@ All other interrupts and all exceptions point to code that just halts the CPU in
 : [HAL_TIM_ConfigClockSource]
 ;08005050
 : [HAL_TIM_Encoder_Init]
+;080050e8
+: [HAL_TIM_Encoder_MspInit]
 ;0800519e
 : [HAL_TIM_IRQHandler]
 ;0800604c
