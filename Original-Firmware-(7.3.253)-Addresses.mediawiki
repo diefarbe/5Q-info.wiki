@@ -169,6 +169,20 @@ All other interrupts and all exceptions point to code that just halts the CPU in
 : [HAL_TIM_Encoder_MspInit]
 ;0800519e
 : [HAL_TIM_IRQHandler]
+;080053c2
+: [HAL_TIM_PWM_ConfigChannel]
+;08005492
+: [HAL_TIM_PWM_Init]
+;080054c8
+: [HAL_TIM_PWM_MspInit]
+;08009888
+: [TIM_OC1_SetConfig]
+;080098d8
+: [TIM_OC2_SetConfig]
+;08009930
+: [TIM_OC3_SetConfig]
+;08009988
+: [TIM_OC4_SetConfig]
 ;0800604c
 : Update the LED effect for a channel/led when <code>effectId</code> is 2.  See [[LED effect algorithm]] for details.  r0=channel, r1=led number
 ;08006144
