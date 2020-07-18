@@ -88,7 +88,8 @@ The following GPIO setup is done by the original firmware on startup:
 |6 ||push/pull || - ||medium || TIM9_CH2 ||
 |-
 |7
-|colspan="5"|Dynamically set as output or input by main loop
+|colspan="4"|Dynamically set as output or input by main loop
+|L
 |-
 |8 ||push/pull || - ||high || TIM1_CH1N ||
 |-
