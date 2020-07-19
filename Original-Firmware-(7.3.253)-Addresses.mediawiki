@@ -439,6 +439,20 @@ All other interrupts and all exceptions point to code that just halts the CPU in
 |-
 |Init.ClockDivision ||TIM_CLOCKDIVISION_DIV1 
 |}
+;20006e9c
+: State data for TIM9 [TIM_HandleTypeDef] {|
+!Field !!Value
+|-
+|Instance ||TIM9_BASE
+|-
+|Init.Prescaler ||0 
+|-
+|Init.CounterMode ||TIM_COUNTERMODE_UP 
+|-
+|Init.Period ||1024 
+|-
+|Init.ClockDivision ||TIM_CLOCKDIVISION_DIV1 
+|}
 ;20006ed8
 : State data for TIM10, serviced by IRQ25 (TIM1_UP_TIM10) handler [TIM_HandleTypeDef] {|
 !Field !!Value
@@ -450,6 +464,20 @@ All other interrupts and all exceptions point to code that just halts the CPU in
 |Init.CounterMode ||TIM_COUNTERMODE_UP 
 |-
 |Init.Period ||55999 
+|-
+|Init.ClockDivision ||TIM_CLOCKDIVISION_DIV1 
+|}
+;20006f14
+: State data for TIM11 [TIM_HandleTypeDef] {|
+!Field !!Value
+|-
+|Instance ||TIM11_BASE
+|-
+|Init.Prescaler ||0 
+|-
+|Init.CounterMode ||TIM_COUNTERMODE_UP 
+|-
+|Init.Period ||49
 |-
 |Init.ClockDivision ||TIM_CLOCKDIVISION_DIV1 
 |}
