@@ -349,6 +349,12 @@ All other interrupts and all exceptions point to code that just halts the CPU in
 : 13 uint16_t counters which are decremented every 10 TIM5 updates (1 kHz) until they reach 0
 ;200006d6
 : uint16_t counter which is decremented every TIM5 update (10 kHz) until it reaches 0
+;200006d8
+: uint16_t LED SPI mode (0=LED update, 1=Poll status, 2=LED init)
+;200006da
+: 32 bytes data buffer to send in LED SPI mode 2
+;200006fc
+: 3 x 512 bytes data buffers to send in LED SPI mode 0 (round robin)
 ;20000cfc
 : RGB channel 0 current level, one uint16_t per led (216 leds)
 ;2000105c
