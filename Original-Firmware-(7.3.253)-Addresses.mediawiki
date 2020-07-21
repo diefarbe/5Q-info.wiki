@@ -165,9 +165,9 @@ All other interrupts and all exceptions point to code that just halts the CPU in
 : [HAL_TIMEx_ConfigBreakDeadTime]
 ;08004d44
 : [HAL_TIMEx_MasterConfigSynchronization]
-:08004d94
+;08004d94
 : [HAL_TIMEx_PWMN_Start]
-:08004db8
+;08004db8
 : [HAL_TIMEx_PWMN_Stop]
 ;08004dfc
 : [HAL_TIM_Base_Init]
