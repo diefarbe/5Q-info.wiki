@@ -121,12 +121,36 @@ All other interrupts and all exceptions point to code that just halts the CPU in
 : [HAL_NVIC_SetPriority]
 ;080035a0
 : [HAL_NVIC_SetPriorityGrouping]
+;0800362a
+: [HAL_PCD_ConnectCallback]
+;08003632
+: [HAL_PCD_DataInStageCallback]
+;08003644
+: [HAL_PCD_DataOutStageCallback]
+;08003658
+: [HAL_PCD_DeActivateRemoteWakeup]
+;0800366a
+: [HAL_PCD_DisconnectCallback]
 ;08003870
 : Interrupt service routine for USB interrupts [HAL_PCD_IRQHandler]
+;08003c6e
+: [HAL_PCD_ISOINIncompleteCallback]
+;08003c76
+: [HAL_PCD_ISOOUTIncompleteCallback]
 ;08003c80
 : [HAL_PCD_Init]
 ;08003d40
 : [HAL_PCD_MspInit]
+;08003da4
+: [HAL_PCD_ResetCallback]
+;08003dc4
+: [HAL_PCD_ResumeCallback]
+;08003dda
+: [HAL_PCD_SOFCallback]
+;08003e06
+: [HAL_PCD_SetupStageCallback]
+;08003e40
+: [HAL_PCD_SuspendCallback]
 ;08003e70
 : [HAL_RCCEx_PeriphCLKConfig]
 ;08003fd4
