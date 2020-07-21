@@ -99,6 +99,8 @@ All other interrupts and all exceptions point to code that just halts the CPU in
 : Common code for all DMA IRQ handlers [HAL_DMA_IRQHandler]
 ;08002e70
 : [HAL_DMA_Init]
+;08002fb8
+: [HAL_Delay]
 ;08003284
 : [HAL_GPIO_Init]
 ;0800340c
@@ -153,6 +155,8 @@ All other interrupts and all exceptions point to code that just halts the CPU in
 : [HAL_PCD_SOFCallback]
 ;08003e06
 : [HAL_PCD_SetupStageCallback]
+;08003e14
+: [HAL_PCD_Start]
 ;08003e40
 : [HAL_PCD_SuspendCallback]
 ;08003e70
@@ -265,6 +269,10 @@ All other interrupts and all exceptions point to code that just halts the CPU in
 : Service routine for TIM10 update interrupt.  Updates the LEDs.
 ;0800a9a0
 : Prepare USB feature report reply (clears the buffer and inserts the three first bytes)
+;0800aba2
+: [USB_DevConnect]
+;0800b180
+: [USB_EnableGlobalInt]
 ;0800b950
 : Main function
 
