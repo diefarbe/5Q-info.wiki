@@ -121,6 +121,10 @@ All other interrupts and all exceptions point to code that just halts the CPU in
 : [HAL_NVIC_SetPriority]
 ;080035a0
 : [HAL_NVIC_SetPriorityGrouping]
+;080035c4
+: [HAL_PCDEx_SetRxFiFo]
+;080035cc
+: [HAL_PCDEx_SetTxFiFo]
 ;0800362a
 : [HAL_PCD_ConnectCallback]
 ;08003632
