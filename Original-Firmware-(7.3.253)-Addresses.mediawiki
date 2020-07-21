@@ -105,6 +105,10 @@ All other interrupts and all exceptions point to code that just halts the CPU in
 : [HAL_GPIO_WritePin]
 ;08003418
 : [HAL_GetTick]
+;08003424
+: [HAL_IWDG_Init]
+;08003476
+: [HAL_IWDG_Refresh]
 ;08003494
 : [HAL_Init]
 ;080034c8
@@ -559,3 +563,5 @@ All other interrupts and all exceptions point to code that just halts the CPU in
 : State data for IRQ15 (DMA1_Stream4, SPI2_TX) handler [DMA_HandleTypeDef]
 ;20007060
 : State data for IRQ14 (DMA1_Stream3, SPI2_RX) handler [DMA_HandleTypeDef]
+;200070c0
+: Handle for IWDG [IWDG_HandleTypeDef]
