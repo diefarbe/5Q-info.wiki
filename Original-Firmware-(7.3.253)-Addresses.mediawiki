@@ -267,6 +267,12 @@ All other interrupts and all exceptions point to code that just halts the CPU in
 : [TIM_Base_SetConfig]
 ;08009a48
 : Service routine for TIM10 update interrupt.  Updates the LEDs.
+;0800a680
+: [USBD_LL_Start]
+;0800a6fa
+: [USBD_RegisterClass]
+;0800a794
+: [USBD_Start]
 ;0800a9a0
 : Prepare USB feature report reply (clears the buffer and inserts the three first bytes)
 ;0800aba2
@@ -381,10 +387,16 @@ All other interrupts and all exceptions point to code that just halts the CPU in
 : Threshold level (relative to reference signal) for converting the analog keyboard inputs to a digital signal (uint16_t)
 ;20000122
 : Current column in keyboard scan, stored as a negated bit pattern to output on GPIOD.  Sweeps from 0b0000000000000100 (column 0) to 0b1000000000000000 (column 13).  (uint16_t)
+;20000170
+: HID class [USBD_ClassTypeDef]
 ;20000414
 : ADC1 DMA buffer (uint16_t[12]) rank 1-12, with the following channel order: { CHx, CH1-CH10, CH0 }
 ;2000042c
 : Demultiplexed record of CHx above, updated in a round-robin fashion (uint16_t[11]).  The entries are { CH11, CH12, CH13, CH15.0, CH14.0, CH15.1, CH14.1, CH15.2, CH14.2, CH15.3, CH14.3 }  The subchannels on CH14 and CH15 are selected with GPIO PE0 and PE1 (connected to an external two-channel analog mux, presumably).
+;20000458
+: Handle for USBD driver [USBD_HandleTypeDef]
+;200006a0
+: Descriptors for USBD driver [USBD_DescriptorsTypeDef]
 ;200006bc
 : 13 uint16_t counters which are decremented every 10 TIM5 updates (1 kHz) until they reach 0
 ;200006d6
