@@ -1,0 +1,192 @@
+The following table shows how the physical LED rows and columns (as encoded in the SPI data) maps to logical LED numbers as used in the USB protocol.  The name of the corresponding key is also given for convenience.
+
+{| class="wikitable"
+|-
+!
+! scope="col"| 0
+! scope="col"| 1
+! scope="col"| 2
+! scope="col"| 3
+! scope="col"| 4
+! scope="col"| 5
+! scope="col"| 6
+! scope="col"| 7
+! scope="col"| 8
+|-
+! scope="row"| 0
+|141<br/>N-3
+|129<br/>M
+|137<br/>&uarr;
+|72<br/><nowiki>|</nowiki>-L
+|27<br/>F1
+|33<br/>F6
+|84<br/><nowiki>[</nowiki>
+|40<br/>PRT-SC
+|69<br/>N-*
+|-
+! scope="row"| 1
+|165<br/>N-.
+|105<br/>J
+|161<br/>&darr;
+|125<br/>C
+|0<br/><nowiki>|</nowiki>-L
+|32<br/>F5
+|85<br/>]
+|39<br/>F12
+|70<br/>N--
+|-
+! scope="row"| 2
+|166<br/>N-ENT
+|128<br/>N
+|162<br/>&rarr;
+|124<br/>X
+|25<br/>ESC
+|55<br/>6
+|109<br/>&apos;
+|38<br/>F11
+|71<br/><nowiki>|</nowiki>-R
+|-
+! scope="row"| 3
+|164<br/>N-0
+|104<br/>H
+|62<br/>
+|123<br/>Z
+|49<br/>&not;
+|78<br/>T
+|157<br/>WIN-R
+|37<br/>F10
+|95<br/><nowiki>|</nowiki>-R
+|-
+! scope="row"| 4
+|143<br/><nowiki>|</nowiki>-R
+|127<br/>B
+|168<br/><nowiki>|</nowiki>-L
+|102<br/>F
+|50<br/>1
+|79<br/>Y
+|111<br/>&#92;
+|36<br/>F9
+|119<br/><nowiki>|</nowiki>-R
+|-
+! scope="row"| 5
+|191<br/><nowiki>|</nowiki>-R
+|103<br/>G
+|144<br/><nowiki>|</nowiki>-L
+|101<br/>D
+|74<br/>Q
+|56<br/>7
+|135<br/>&#8679;-R
+|60<br/>-
+|47<br/>Q-BUT
+|-
+! scope="row"| 6
+|167<br/><nowiki>|</nowiki>-R
+|126<br/>V
+|120<br/><nowiki>|</nowiki>-L
+|100<br/>S
+|51<br/>2
+|80<br/>U
+|159<br/>CTR-R
+|61<br/>=
+|46<br/>Q-BUT
+|-
+! scope="row"| 7
+|215<br/><nowiki>|</nowiki>-R
+|151<br/>SPC
+|96<br/><nowiki>|</nowiki>-L
+|99<br/>A
+|75<br/>W
+|57<br/>8
+|160<br/>&larr;
+|63<br/>&#8678;
+|22<br/>Q-BUT
+|-
+! scope="row"| 8
+|94<br/>+
+|153<br/>
+|24<br/><nowiki>|</nowiki>-L
+|73<br/>&#8633;
+|52<br/>3
+|81<br/>I
+|17<br/>LIGHT_SCR_LOCK
+|64<br/>INS
+|23<br/>Q-BUT
+|-
+! scope="row"| 9
+|93<br/>N-9
+|155<br/>ALT-R
+|48<br/><nowiki>|</nowiki>-L
+|97<br/>&#8682;
+|76<br/>E
+|58<br/>9
+|90<br/>P-DN
+|65<br/>HOME
+|20<br/>M3
+|-
+! scope="row"| 10
+|117<br/>N-6
+|156<br/>FN
+|?
+|121<br/>&#8679;-L
+|53<br/>4
+|82<br/>O
+|16<br/>LIGHT_CAPS_LOCK
+|66<br/>P-UP
+|19<br/>M2
+|-
+! scope="row"| 11
+|92<br/>N-8
+|132<br/>/
+|148<br/>
+|145<br/>CTR-L
+|77<br/>R
+|108<br/>&#59;
+|89<br/>END
+|91<br/>N-7
+|18<br/>M1
+|-
+! scope="row"| 12
+|116<br/>N-5
+|131<br/>.
+|118<br/>
+|192<br/><nowiki>|</nowiki>-L
+|54<br/>5
+|59<br/>0
+|15<br/>LIGHT_NUM_LOCK
+|67<br/>NUM
+|?
+|-
+! scope="row"| 13
+|140<br/>N-2
+|107<br/>L
+|163<br/>
+|146<br/>WIN-L
+|30<br/>F4
+|83<br/>P
+|14<br/>LIGHT_GAME_MODE
+|68<br/>N-/
+|43<br/>M1
+|-
+! scope="row"| 14
+|115<br/>N-4
+|130<br/>,
+|133<br/>
+|122<br/>`
+|29<br/>F3
+|35<br/>F8
+|88<br/>DEL
+|42<br/>PAUSE
+|44<br/>M2
+|-
+! scope="row"| 15
+|139<br/>N-1
+|106<br/>K
+|154<br/>
+|147<br/>ALT-L
+|28<br/>F2
+|34<br/>F7
+|87<br/>&crarr;
+|41<br/>SRC-LK
+|45<br/>M3
+
+|}
