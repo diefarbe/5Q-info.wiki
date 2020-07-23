@@ -161,7 +161,7 @@ Keymap used by original firmware (HID usage page / ID, and name)
 |7/34<br/>‘
 |7/32<br/>#
 |7/38<br/>/
-|fff1/1<br/>WIN-R
+|fff1/1<br/>FN
 |7/e6<br/>ALT-R
 |-
 ! scope="row"| ADC CH7<br/>(PA7)
