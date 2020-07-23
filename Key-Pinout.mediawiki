@@ -48,3 +48,183 @@ Each of these keys live in an ADC channel
 |}
 
 PD02-PD15 are used to select which key in a row to probe, by pulling the signal corresponding to the desired column low.
+
+Keymap used by original firmware (HID usage page / ID, and name)
+
+{| class="wikitable"
+!
+! scope="col"| PD2
+! scope="col"| PD3
+! scope="col"| PD4
+! scope="col"| PD5
+! scope="col"| PD6
+! scope="col"| PD7
+! scope="col"| PD8
+! scope="col"| PD9
+! scope="col"| PD10
+! scope="col"| PD11
+! scope="col"| PD12
+! scope="col"| PD13
+! scope="col"| PD14
+! scope="col"| PD15
+|-
+! scope="row"| ADC CH1<br/>(PA1)
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+! scope="row"| ADC CH2<br/>(PA2)
+|7/3a<br/>F1
+|7/29<br/>ESC
+|7/1f<br/>2
+|7/1e<br/>1
+|7/35<br/>&not;
+|7/14<br/>Q
+|7/2b<br/>&#8633;
+|7/4<br/>A
+|7/39<br/>&#8682;
+|7/64<br/>&#92; (UK)
+|7/1d<br/>Z
+|7/e1<br/>&#8679;-L
+|7/e3<br/>WIN-L
+|7/e0<br/>CTR-L
+|-
+! scope="row"| ADC CH3<br/>(PA3)
+|7/3c<br/>F3
+|7/3b<br/>F2
+|7/20<br/>3
+|7/21<br/>4
+|7/8<br/>E
+|7/1a<br/>W
+|7/15<br/>R
+|7/16<br/>S
+|7/9<br/>F
+|7/7<br/>D
+|7/1b<br/>X
+|7/6<br/>C
+|7/8b<br/>NFER
+|7/e2<br/>ALT-L
+|-
+! scope="row"| ADC CH4<br/>(PA4)
+|7/3e<br/>F5
+|7/3d<br/>F4
+|7/24<br/>7
+|7/22<br/>5
+|7/23<br/>6
+|7/1c<br/>Y
+|7/17<br/>T
+|7/b<br/>H
+|7/a<br/>G
+|7/5<br/>B
+|7/11<br/>N
+|7/19<br/>V
+|7/2c<br/>SPC
+|7/88<br/>KANA
+|-
+! scope="row"| ADC CH5<br/>(PA5)
+|7/3f<br/>F6
+|7/40<br/>F7
+|7/25<br/>8
+|7/26<br/>9
+|7/c<br/>I
+|7/18<br/>U
+|7/12<br/>O
+|7/d<br/>J
+|7/f<br/>L
+|7/e<br/>K
+|7/10<br/>M
+|7/37<br/>.
+|7/36<br/>,
+|7/8a<br/>XFER
+|-
+! scope="row"| ADC CH6<br/>(PA6)
+|7/42<br/>F9
+|7/41<br/>F8
+|7/2e<br/>=
+|7/27<br/>0
+|7/2d<br/>-
+|7/2f<br/><nowiki>[</nowiki>
+|7/13<br/>P
+|7/30<br/><nowiki>]</nowiki>
+|7/33<br/>;
+|7/34<br/>‘
+|7/32<br/>#
+|7/38<br/>/
+|f1/1<br/>WIN-R
+|7/e6<br/>ALT-R
+|-
+! scope="row"| ADC CH7<br/>(PA7)
+|7/43<br/>F10
+|7/45<br/>F12
+|7/89<br/>&yen;
+|7/44<br/>F11
+|7/2a<br/>&#8678;
+|7/49<br/>INS
+|7/4c<br/>DEL
+|7/4d<br/>END
+|7/31<br/>&#92; (US)
+|7/28<br/>&crarr;
+|7/e5<br/>&#8679;-R
+|7/87<br/>&#92; (JP)
+|7/65<br/>MENU
+|7/e4<br/>CTR-R
+|-
+! scope="row"| ADC CH8<br/>(PB0)
+|7/48<br/>PAUSE
+|7/46<br/>PRT-SC
+|7/53<br/>NUM
+|7/47<br/>SCR-LK
+|7/4b<br/>P-UP
+|7/4a<br/>HOME
+|7/5f<br/>N-7
+|7/4e<br/>P-DN
+|7/5c<br/>N-4
+|7/59<br/>N-1
+|7/52<br/>&uarr;
+|7/51<br/>&darr;
+|7/4f<br/>&rarr;
+|7/50<br/>&larr;
+|-
+! scope="row"| ADC CH9<br/>(PB1)
+|
+|
+|c/cd<br/>&#9199;
+|f0/6<br/>&#128161;
+|7/54<br/>N-/
+|7/61<br/>N-9
+|7/60<br/>N-8
+|7/5e<br/>N-6
+|7/5d<br/>N-5
+|7/5a<br/>N-2
+|7/5b<br/>N-3
+|7/62<br/>N-0
+|7/85<br/>N-,
+|7/63<br/>N-.
+|-
+! scope="row"| ADC CH10<br/>(PC0)
+|f0/e<br/>Q-BUT
+|
+|f0/0<br/>&#9197;
+|
+|7/55<br/>N-*
+|7/56<br/>N--
+|7/57<br/>N-+
+|7/86<br/>N-=
+|
+|
+|
+|
+|
+|7/58<br/>N-ENT
+|}
