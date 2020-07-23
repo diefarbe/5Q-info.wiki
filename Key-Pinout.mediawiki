@@ -200,7 +200,7 @@ Keymap used by original firmware (HID usage page / ID, and name)
 |
 |
 |c/cd<br/>&#9199;
-|f0/6<br/>&#128161;
+|fff0/6<br/>&#128161;
 |7/54<br/>N-/
 |7/61<br/>N-9
 |7/60<br/>N-8
@@ -213,9 +213,9 @@ Keymap used by original firmware (HID usage page / ID, and name)
 |7/63<br/>N-.
 |-
 ! scope="row"| ADC CH10<br/>(PC0)
-|f0/e<br/>Q-BUT
+|fff0/e<br/>Q-BUT
 |
-|f0/0<br/>&#9197;
+|fff0/0<br/>&#9197;
 |
 |7/55<br/>N-*
 |7/56<br/>N--
