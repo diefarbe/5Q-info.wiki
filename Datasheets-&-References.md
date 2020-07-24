@@ -6,7 +6,7 @@
 [L324A](https://www.ti.com/lit/ds/symlink/lm2902.pdf)
 [CU253C](http://www.ti.com/lit/ds/symlink/sn74cbt3253c.pdf)
 [AD240](https://www.ti.com/lit/ds/symlink/sn74act240.pdf)
-[25LC08C-E](https://www.aliexpress.com/item/25LC08C-E-SN-BOM/32387041278.html)
+[25LC08C-E](http://ww1.microchip.com/downloads/en/DeviceDoc/22151b.pdf)
 [5M80Z](https://www.intel.com/content/dam/altera-www/global/en_US/pdfs/literature/hb/max-v/max5_handbook.pdf)
 [5M80Z Pinouts](https://www.intel.com/content/dam/altera-www/global/en_US/pdfs/literature/dp/max-v/5m80z.pdf)
 [S782](https://www.vishay.com/docs/67954/sis782dn.pdf)
