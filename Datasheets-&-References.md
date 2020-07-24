@@ -7,5 +7,5 @@
 [25LC08C-E](https://www.aliexpress.com/item/25LC08C-E-SN-BOM/32387041278.html)
 [5M80Z](https://www.intel.com/content/dam/altera-www/global/en_US/pdfs/literature/hb/max-v/max5_handbook.pdf)
 [5M80Z Pinouts](https://www.intel.com/content/dam/altera-www/global/en_US/pdfs/literature/dp/max-v/5m80z.pdf)
-
+[S782](https://www.vishay.com/docs/67954/sis782dn.pdf)
 
