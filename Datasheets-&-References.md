@@ -3,9 +3,11 @@
 [25Q16jvsiq](https://www.winbond.com/resource-files/w25q16jv%20spi%20revd%2008122016.pdf)
 [AD574A](http://www.analog.com/media/en/technical-documentation/data-sheets/AD574A.pdf)
 [L339A](http://www.ti.com/lit/ds/symlink/lm2901.pdf)
+[L324A](https://www.ti.com/lit/ds/symlink/lm2902.pdf)
 [CU253C](http://www.ti.com/lit/ds/symlink/sn74cbt3253c.pdf)
+[AD240](https://www.ti.com/lit/ds/symlink/sn74act240.pdf)
 [25LC08C-E](https://www.aliexpress.com/item/25LC08C-E-SN-BOM/32387041278.html)
 [5M80Z](https://www.intel.com/content/dam/altera-www/global/en_US/pdfs/literature/hb/max-v/max5_handbook.pdf)
 [5M80Z Pinouts](https://www.intel.com/content/dam/altera-www/global/en_US/pdfs/literature/dp/max-v/5m80z.pdf)
 [S782](https://www.vishay.com/docs/67954/sis782dn.pdf)
-
+[Z790](https://www.vishay.com/docs/67669/siz790dt.pdf)
